@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
 <title>Ishita Agarwal, AI Engineer</title>
-<style>path{stroke:#1B2340;stroke-width:8;stroke-linecap:round}@media (prefers-reduced-motion:no-preference){.a,.b{transform-origin:0 344px;animation:p 1.6s ease-in-out infinite alternate}.b{animation-delay:-.8s}@keyframes p{to{transform:scaleY(.5)}}}</style>
-<rect width="1200" height="440" rx="14" fill="#F2B81B"/>
-<text x="56" y="136" font-size="112" font-weight="800" letter-spacing="-3" fill="#1B2340">Ishita Agarwal</text>
-<text x="60" y="198" font-size="38" fill="#1B2340">AI engineer. I build agents that act,</text>
-<text x="60" y="246" font-size="38" fill="#1B2340">and the guards that keep them safe.</text>
-<path class="a" d="M64 298v93M100 290v108M136 319v51M172 313v62M208 308v72M244 308v73M280 313v63M316 322v44M352 316v57M388 330v28M424 330v28M460 329v31M496 308v72M532 302v84M568 311v66M604 327v35M640 295v99M676 290v109M712 302v84M748 336v16M784 314v61"/>
-<path class="b" d="M82 301v86M118 311v67M154 329v30M190 291v107M226 298v92M262 311v66M298 334v20M334 320v49M370 323v43M406 334v20M442 331v26M478 323v42M514 310v69M550 310v68M586 318v53M622 307v75M658 293v103M694 300v88M730 313v63M766 313v62"/>
-<path d="M820 339v11M838 340v9M856 340v8M874 339v11M892 337v14M910 336v16M928 337v15M946 339v11M964 340v8M982 340v8M1000 339v11M1018 337v14M1036 336v16M1054 337v15M1072 339v11M1090 340v8M1108 340v8M1126 339v11"/>
-<rect x="795" y="272" width="14" height="144" rx="3" fill="#fff"/>
+<rect width="1200" height="180" rx="10" fill="#0F3B37"/>
+<style>path{stroke:#7FE0BD;stroke-width:6;stroke-linecap:round}@media (prefers-reduced-motion:no-preference){.a{transform-origin:0 90px;animation:p 1.8s ease-in-out infinite alternate}@keyframes p{to{transform:scaleY(.55)}}}</style>
+<text x="44" y="88" font-size="64" font-weight="800" letter-spacing="-1" fill="#fff">Ishita Agarwal</text>
+<text x="46" y="136" font-size="31" fill="#DCEBE7">AI Engineer, agentic AI and LLM security</text>
+<path class="a" d="M808 44v92M823 75v31M838 57v66M853 61v58M868 74v33M883 47v87M898 57v66M913 54v72M928 53v75M943 78v24M958 77v26M973 73v35M988 51v78M1003 65v50M1018 57v66M1033 74v32"/>
+<path d="M1063 86v8M1078 86v8M1093 86v8M1108 86v8M1123 86v8M1138 86v8M1153 86v8"/>
+<rect x="1043" y="34" width="10" height="112" rx="3" fill="#fff"/>
 </svg>
