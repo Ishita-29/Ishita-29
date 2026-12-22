@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
-<title>Ishita Agarwal, AI Engineer</title>
+<title>Ishita Agarwal, Forward Deployed Engineer | AI Engineer, Agentic Systems, Production ML</title>
 <rect width="1200" height="180" rx="10" fill="#0F3B37"/>
 <style>path{stroke:#7FE0BD;stroke-width:6;stroke-linecap:round}@media (prefers-reduced-motion:no-preference){.a{transform-origin:0 90px;animation:p 1.8s ease-in-out infinite alternate}@keyframes p{to{transform:scaleY(.55)}}}</style>
-<text x="44" y="88" font-size="64" font-weight="800" letter-spacing="-1" fill="#fff">Ishita Agarwal</text>
-<text x="46" y="136" font-size="31" fill="#DCEBE7">AI Engineer, agentic AI and LLM security</text>
+<text x="44" y="74" font-size="58" font-weight="800" letter-spacing="-1" fill="#fff">Ishita Agarwal</text>
+<text x="46" y="116" font-size="29" fill="#DCEBE7">Forward Deployed Engineer | AI Engineer<tspan x="46" dy="36">Agentic Systems, Production ML</tspan></text>
 <path class="a" d="M808 44v92M823 75v31M838 57v66M853 61v58M868 74v33M883 47v87M898 57v66M913 54v72M928 53v75M943 78v24M958 77v26M973 73v35M988 51v78M1003 65v50M1018 57v66M1033 74v32"/>
 <path d="M1063 86v8M1078 86v8M1093 86v8M1108 86v8M1123 86v8M1138 86v8M1153 86v8"/>
 <rect x="1043" y="34" width="10" height="112" rx="3" fill="#fff"/>
