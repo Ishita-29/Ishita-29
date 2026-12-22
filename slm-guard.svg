@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>Attacks that succeed, average of 7 models: No guard 63.7%, With SLM-Guard 9.6%</title>
+<rect width="1000" height="270" rx="14" fill="#1B2340"/>
+<text x="40" y="60" font-size="33" font-weight="800" fill="#fff">Attacks that succeed, average of 7 models</text>
+<text x="40" y="133" font-size="31" fill="#DDE1EE">No guard</text><path d="M330 96h431q6 0 6 6v40q0 6-6 6h-431z" fill="#8089A6"/><text x="783" y="136" font-size="39" font-weight="800" fill="#fff">63.7%</text>
+<text x="40" y="213" font-size="31" fill="#DDE1EE">With SLM-Guard</text><path d="M330 176h60q6 0 6 6v40q0 6-6 6h-60z" fill="#F2B81B"/><text x="412" y="216" font-size="39" font-weight="800" fill="#fff">9.6%</text>
+</svg>
