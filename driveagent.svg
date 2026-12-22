@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>Hazards missed (lower is better): GPT-4o 18.4%, DriveAgent, 3.8B 12.8%</title>
+<rect width="1000" height="270" rx="14" fill="#1B2340"/>
+<text x="40" y="60" font-size="33" font-weight="800" fill="#fff">Hazards missed (lower is better)</text>
+<text x="40" y="133" font-size="31" fill="#DDE1EE">GPT-4o</text><path d="M330 96h436q6 0 6 6v40q0 6-6 6h-436z" fill="#8089A6"/><text x="788" y="136" font-size="39" font-weight="800" fill="#fff">18.4%</text>
+<text x="40" y="213" font-size="31" fill="#DDE1EE">DriveAgent, 3.8B</text><path d="M330 176h301q6 0 6 6v40q0 6-6 6h-301z" fill="#F2B81B"/><text x="653" y="216" font-size="39" font-weight="800" fill="#fff">12.8%</text>
+</svg>
