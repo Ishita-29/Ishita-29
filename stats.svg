@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 106" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
-<title>3.5 years building AI systems, 6 published patents, 92% accuracy catching prompt attacks, under 50 ms production latency</title>
+<title>3.5 years building AI systems, 5 published patents, 92% accuracy catching prompt attacks, under 50 ms production latency</title>
 <rect width="1000" height="106" rx="10" fill="#0F3B37"/>
 <text x="36" y="50" font-size="35" font-weight="800" fill="#7FE0BD">3.5 years</text><text x="36" y="82" font-size="21" fill="#DCEBE7">building AI systems</text>
-<text x="290" y="50" font-size="35" font-weight="800" fill="#7FE0BD">6 patents</text><text x="290" y="82" font-size="21" fill="#DCEBE7">published</text>
+<text x="290" y="50" font-size="35" font-weight="800" fill="#7FE0BD">5 patents</text><text x="290" y="82" font-size="21" fill="#DCEBE7">published</text>
 <text x="520" y="50" font-size="35" font-weight="800" fill="#7FE0BD">92% accuracy</text><text x="520" y="82" font-size="21" fill="#DCEBE7">catching prompt attacks</text>
 <text x="800" y="50" font-size="35" font-weight="800" fill="#7FE0BD">&lt;50 ms</text><text x="800" y="82" font-size="21" fill="#DCEBE7">production latency</text>
 </svg>
