@@ -1,7 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 146" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 146" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
 <title>Driving hazards missed: GPT-4o 18.4%, DriveAgent 12.8%</title>
-<rect width="500" height="146" rx="7" fill="#0F3B37"/>
-<text x="20" y="34" font-size="21" font-weight="800" fill="#fff">Driving hazards missed</text>
-<text x="20" y="73" font-size="20" fill="#DCEBE7">GPT-4o</text><path d="M165 52h216q4 0 4 4v20q0 4-4 4h-216z" fill="#7C9A96"/><text x="395" y="74" font-size="22" font-weight="800" fill="#fff">18.4%</text>
-<text x="20" y="115" font-size="20" fill="#DCEBE7">DriveAgent</text><path d="M165 94h149q4 0 4 4v20q0 4-4 4h-149z" fill="#7FE0BD"/><text x="328" y="116" font-size="22" font-weight="800" fill="#fff">12.8%</text>
+<defs>
+<linearGradient id="b"><stop stop-color="#0A2422"/><stop offset=".5" stop-color="#15433E"/><stop offset="1" stop-color="#0A2020"/></linearGradient>
+<linearGradient id="w" gradientUnits="userSpaceOnUse" x1="160" y1="0" x2="380" y2="0"><stop stop-color="#45B8D0"/><stop offset="1" stop-color="#8FF0B4"/></linearGradient>
+<filter id="t" x="-20%" y="-60%" width="140%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#3FD6C6" flood-opacity=".7"/></filter>
+</defs>
+<rect width="500" height="146" rx="10" fill="url(#b)"/>
+<path stroke="#2C6B66" stroke-opacity=".5" d="M160 48V128M215 48V128M270 48V128M325 48V128M380 48V128"/>
+<path stroke="#3F9A92" stroke-opacity=".6" stroke-width="1.5" d="M500 20h-50l-12 12h-44M500 34h-40l-8 8h-30"/>
+<g fill="#4FB5A8"><circle cx="394" cy="32" r="3"/><circle cx="422" cy="42" r="3"/></g>
+<path stroke="#5CCFC4" stroke-width="2" d="M10 24V16l5-5h9M10 122v8l5 5h9M490 122v8l-5 5h-9"/>
+<text x="24" y="36" font-size="22" font-weight="800" fill="#fff" filter="url(#t)">Driving hazards missed</text>
+<g font-size="20" fill="#D5EFEA"><text x="24" y="75">GPT-4o</text><text x="24" y="117">DriveAgent</text></g>
+<rect x="160" y="57" width="220" height="24" rx="4" fill="#5F8A86"/>
+<rect x="160" y="99" width="153" height="24" rx="4" fill="url(#w)" filter="url(#t)"/>
+<g font-size="22" font-weight="800" fill="#fff"><text x="390" y="77">18.4%</text><text x="325" y="119">12.8%</text></g>
 </svg>
