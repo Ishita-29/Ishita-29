@@ -1,8 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 106" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 106" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
 <title>3.5 years building AI systems, 5 published patents, 92% accuracy catching prompt attacks, under 50 ms production latency</title>
-<rect width="1000" height="106" rx="10" fill="#0F3B37"/>
-<text x="36" y="50" font-size="35" font-weight="800" fill="#7FE0BD">3.5 years</text><text x="36" y="82" font-size="21" fill="#DCEBE7">building AI systems</text>
-<text x="290" y="50" font-size="35" font-weight="800" fill="#7FE0BD">5 patents</text><text x="290" y="82" font-size="21" fill="#DCEBE7">published</text>
-<text x="520" y="50" font-size="35" font-weight="800" fill="#7FE0BD">92% accuracy</text><text x="520" y="82" font-size="21" fill="#DCEBE7">catching prompt attacks</text>
-<text x="800" y="50" font-size="35" font-weight="800" fill="#7FE0BD">&lt;50 ms</text><text x="800" y="82" font-size="21" fill="#DCEBE7">production latency</text>
+<defs>
+<linearGradient id="b"><stop stop-color="#0A2422"/><stop offset=".5" stop-color="#15433E"/><stop offset="1" stop-color="#0A2020"/></linearGradient>
+<linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="76"><stop stop-color="#8FF0B4"/><stop offset="1" stop-color="#45B8D0"/></linearGradient>
+<filter id="t" x="-20%" y="-60%" width="140%" height="220%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#3FD6C6" flood-opacity=".7"/></filter>
+</defs>
+<rect width="1000" height="106" rx="10" fill="url(#b)"/>
+<path stroke="#3F9A92" stroke-opacity=".6" stroke-width="1.5" d="M254 0v106M467 0v106M753 0v106"/>
+<g fill="#4FB5A8"><circle cx="254" cy="53" r="3"/><circle cx="467" cy="53" r="3"/><circle cx="753" cy="53" r="3"/></g>
+<path stroke="#5CCFC4" stroke-width="2" d="M12 26V18l5-5h9M12 80v8l5 5h9M988 26V18l-5-5h-9M988 80v8l-5 5h-9"/>
+<g stroke="url(#w)" stroke-width="2.5">
+<path d="M30 40h28v28H30zM30 49h28M38 40v-6M50 40v-6M38 58h12"/>
+<path d="M274 34h16l8 8v28h-24zM290 34v8h8M280 52h12M280 60h12"/>
+<path d="M499 34l14 5v12c0 10-6 16-14 20-8-4-14-10-14-20V39zM492 52l5 5 9-10"/>
+<path d="M785 34l-14 21h11l-3 17 15-22h-11z"/>
+</g>
+<g font-size="29" font-weight="800" fill="#fff" filter="url(#t)"><text x="70" y="51">3.5 years</text><text x="314" y="51">5 patents</text><text x="527" y="51">92% accuracy</text><text x="813" y="51">&lt;50 ms</text></g>
+<g font-size="18" fill="#A9E8D3"><text x="70" y="77">building AI systems</text><text x="314" y="77">published</text><text x="527" y="77">catching prompt attacks</text><text x="813" y="77">production latency</text></g>
 </svg>
