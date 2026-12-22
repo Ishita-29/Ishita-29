@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
-<title>3.5 years building AI systems, 6 published patents, 92% accuracy catching prompt attacks, under 50 ms latency</title>
-<rect width="1000" height="210" rx="14" fill="#1B2340"/>
-<text x="40" y="96" font-size="66" font-weight="800" fill="#F2B81B">3.5</text><text x="40" y="138" font-size="25" fill="#DDE1EE">years building<tspan x="40" dy="32">AI systems</tspan></text>
-<text x="250" y="96" font-size="66" font-weight="800" fill="#F2B81B">6</text><text x="250" y="138" font-size="25" fill="#DDE1EE">published<tspan x="250" dy="32">patents</tspan></text>
-<text x="425" y="96" font-size="66" font-weight="800" fill="#F2B81B">92%</text><text x="425" y="138" font-size="25" fill="#DDE1EE">accuracy catching<tspan x="425" dy="32">prompt attacks</tspan></text>
-<text x="725" y="96" font-size="66" font-weight="800" fill="#F2B81B">&lt;50 ms</text><text x="725" y="138" font-size="25" fill="#DDE1EE">production<tspan x="725" dy="32">latency</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 106" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>3.5 years building AI systems, 6 published patents, 92% accuracy catching prompt attacks, under 50 ms production latency</title>
+<rect width="1000" height="106" rx="10" fill="#0F3B37"/>
+<text x="36" y="50" font-size="35" font-weight="800" fill="#7FE0BD">3.5 years</text><text x="36" y="82" font-size="21" fill="#DCEBE7">building AI systems</text>
+<text x="290" y="50" font-size="35" font-weight="800" fill="#7FE0BD">6 patents</text><text x="290" y="82" font-size="21" fill="#DCEBE7">published</text>
+<text x="520" y="50" font-size="35" font-weight="800" fill="#7FE0BD">92% accuracy</text><text x="520" y="82" font-size="21" fill="#DCEBE7">catching prompt attacks</text>
+<text x="800" y="50" font-size="35" font-weight="800" fill="#7FE0BD">&lt;50 ms</text><text x="800" y="82" font-size="21" fill="#DCEBE7">production latency</text>
 </svg>
