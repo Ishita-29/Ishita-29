@@ -1,10 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img">
 <title>Ishita Agarwal, Forward Deployed Engineer | AI Engineer, Agentic Systems, Production ML</title>
-<rect width="1200" height="180" rx="10" fill="#0F3B37"/>
-<style>path{stroke:#7FE0BD;stroke-width:6;stroke-linecap:round}@media (prefers-reduced-motion:no-preference){.a{transform-origin:0 90px;animation:p 1.8s ease-in-out infinite alternate}@keyframes p{to{transform:scaleY(.55)}}}</style>
-<text x="44" y="74" font-size="58" font-weight="800" letter-spacing="-1" fill="#fff">Ishita Agarwal</text>
-<text x="46" y="116" font-size="29" fill="#DCEBE7">Forward Deployed Engineer | AI Engineer<tspan x="46" dy="36">Agentic Systems, Production ML</tspan></text>
-<path class="a" d="M808 44v92M823 75v31M838 57v66M853 61v58M868 74v33M883 47v87M898 57v66M913 54v72M928 53v75M943 78v24M958 77v26M973 73v35M988 51v78M1003 65v50M1018 57v66M1033 74v32"/>
-<path d="M1063 86v8M1078 86v8M1093 86v8M1108 86v8M1123 86v8M1138 86v8M1153 86v8"/>
-<rect x="1043" y="34" width="10" height="112" rx="3" fill="#fff"/>
+<defs>
+<linearGradient id="b"><stop stop-color="#0A2422"/><stop offset=".5" stop-color="#15433E"/><stop offset="1" stop-color="#0A2020"/></linearGradient>
+<linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="42" x2="0" y2="138"><stop stop-color="#8FF0B4"/><stop offset="1" stop-color="#45B8D0"/></linearGradient>
+<filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="t" x="-10%" y="-90%" width="120%" height="280%"><feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#3FD6C6"/></filter>
+<filter id="u" x="-10%" y="-20%" width="120%" height="140%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#45D0C0" flood-opacity=".8"/></filter>
+<clipPath id="c"><rect width="1200" height="180" rx="12"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion:no-preference){.a{transform-origin:0 90px;animation:p 1.8s ease-in-out infinite alternate}@keyframes p{to{transform:scaleY(.6)}}}</style>
+<g clip-path="url(#c)">
+<path fill="url(#b)" d="M0 0h1200v180H0z"/>
+<path stroke="#2C6B66" stroke-opacity=".45" d="M760 0V180M791 0V180M822 0V180M853 0V180M884 0V180M915 0V180M946 0V180M977 0V180M1008 0V180M1039 0V180M1070 0V180M1101 0V180M1132 0V180M1163 0V180M1194 0V180M740 30H1200M740 60H1200M740 90H1200M740 120H1200M740 150H1200"/>
+<g stroke="#3F9A92" stroke-opacity=".6" stroke-width="1.5">
+<path d="M0 58h18l12 12h16M0 74h14l8 8h24M0 106h14l8-8h24M0 122h18l12-12h16M76 0v14l10 10v10M94 0v34M112 0v14l-10 10v10M76 180v-14l10-10v-10M94 180v-34M112 180v-14l-10-10v-10"/>
+<path d="M676 70h8l14-16h26M676 82h36l10-9h14M676 98h44M676 110h6l12 14h32"/>
+<path d="M606 0l54 26 62-26M660 26l78 18 40-44M738 44l-24 58 60 46 40 32M714 102l-34 50-60 28M680 152l94-4"/>
+</g>
+<g fill="#4FB5A8"><circle cx="727" cy="54" r="3"/><circle cx="739" cy="73" r="3"/><circle cx="723" cy="98" r="3"/><circle cx="729" cy="124" r="3"/><circle cx="660" cy="26" r="4"/><circle cx="738" cy="44" r="4"/><circle cx="680" cy="152" r="4"/><circle cx="774" cy="148" r="4"/></g>
+<path stroke="#5CCFC4" stroke-width="2.5" d="M44 50V40l6-6h10M44 130v10l6 6h10M668 50V40l-6-6h-10M668 130v10l-6 6h-10"/>
+<g stroke="url(#w)" stroke-width="3">
+<path d="M94 54c-8-7-19-3-20 6-10 0-15 10-10 18-8 6-8 18 0 24-5 8 0 18 10 18 1 9 12 13 20 6zM94 74H82l-6-6M94 90H76M94 106H82l-6 6"/>
+<path d="M94 72h26v36H94M120 80h12M120 90h18M120 100h12M102 72V60M112 72V56M102 108v12M112 108v16"/>
+</g>
+<path fill="#6FE3D2" d="M101 80h12v20h-12z"/>
+<g fill="#8FF0B4"><circle cx="73" cy="66" r="3.5"/><circle cx="73" cy="90" r="3.5"/><circle cx="73" cy="114" r="3.5"/><circle cx="135" cy="80" r="3"/><circle cx="141" cy="90" r="3"/><circle cx="135" cy="100" r="3"/><circle cx="102" cy="57" r="3"/><circle cx="112" cy="53" r="3"/><circle cx="102" cy="123" r="3"/><circle cx="112" cy="127" r="3"/></g>
+<g stroke="#fff" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="2" filter="url(#t)"><path transform="translate(180.5 54)scale(0.947 1)" d="M0-3v33M40 0h-22q-5 0-5 5v3.5q0 5 5 5h17q5 0 5 5v3.5q0 5-5 5h-22M53-3v33M80-3v33M53 13.5h27M93-3v33M103 0h34M120 0v30M147 30v-25q0-5 5-5h17q5 0 5 5v25M147 17h27M207 30v-25q0-5 5-5h17q5 0 5 5v25M207 17h27M274 0h-22q-5 0-5 5v17q0 5 5 5h22v-12h-12M287 30v-25q0-5 5-5h17q5 0 5 5v25M287 17h27M327 30v-30h22q5 0 5 5v7q0 5-5 5h-22M342 17l11 13M367-3l10 30l10-24l10 24l10-30M420 30v-25q0-5 5-5h17q5 0 5 5v25M420 17h27M460-3v30h28"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" fill="#D5EFEA"><text x="177" y="116" textLength="466">Forward Deployed Engineer | AI Engineer</text><text x="177" y="145" fill="#7FE0BD">Agentic Systems, Production ML</text></g>
+<path stroke="#45B8D0" stroke-opacity=".7" stroke-width="2" d="M748 90h298"/>
+<path class="a" stroke="url(#w)" stroke-width="7" filter="url(#u)" d="M764 83v14M779 78v24M794 70v40M809 42v96M824 71v38M839 54v72M854 60v60M869 70v40M884 44v92M899 55v70M914 51v78M929 52v76M944 75v30M959 74v32M974 69v42M989 48v84M1004 62v56M1019 54v72M1034 71v38"/>
+<path stroke="url(#w)" stroke-width="7" d="M1066 86v8M1081 86v8M1096 86v8M1111 86v8M1126 86v8M1141 86v8M1156 86v8"/>
+<path stroke="#fff" stroke-width="8" stroke-opacity=".5" filter="url(#g)" d="M1049 36v108"/><path stroke="#fff" stroke-width="5" d="M1049 36v108"/>
+</g>
 </svg>
