@@ -43,6 +43,7 @@ It had the highest F1 and fewest missed attacks against 7 existing guardrails, i
 
 ## Tools I use
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-1B2340?style=for-the-badge&logo=python&logoColor=F2B81B">
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-1B2340?style=for-the-badge&logo=pytorch&logoColor=F2B81B">
 <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-1B2340?style=for-the-badge&logo=huggingface&logoColor=F2B81B">
@@ -55,3 +56,4 @@ It had the highest F1 and fewest missed attacks against 7 existing guardrails, i
 <img alt="AWS" src="https://img.shields.io/badge/AWS-1B2340?style=for-the-badge">
 <img alt="FAISS" src="https://img.shields.io/badge/FAISS-1B2340?style=for-the-badge">
 <img alt="Promptfoo" src="https://img.shields.io/badge/Promptfoo-1B2340?style=for-the-badge">
+</p>
